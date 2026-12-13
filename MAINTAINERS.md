@@ -22,7 +22,6 @@ This list is automatically generated from GitHub repository contributor data.
 - [@Rudraksh88](https://github.com/Rudraksh88)
 - [@HeyTurcios](https://github.com/HeyTurcios)
 - [@itsmeadarsh2008](https://github.com/itsmeadarsh2008)
-- [@notzeoxalt2](https://github.com/notzeoxalt2)
 - [@MaverickRox](https://github.com/MaverickRox)
 - [@justcontributor](https://github.com/justcontributor)
 - [@penetratorcwl](https://github.com/penetratorcwl)
